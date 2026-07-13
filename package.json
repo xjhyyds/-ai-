@@ -1,0 +1,21 @@
+{
+  "name": "ai-digital-tour-guide",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev:backend": "pnpm --filter backend dev",
+    "dev:tourist": "pnpm --filter tourist-frontend dev",
+    "dev:admin": "pnpm --filter admin-frontend dev",
+    "dev": "concurrently \"pnpm dev:backend\" \"pnpm dev:tourist\" \"pnpm dev:admin\"",
+    "build:tourist": "pnpm --filter tourist-frontend build",
+    "build:admin": "pnpm --filter admin-frontend build",
+    "seed": "pnpm --filter backend seed",
+    "parse-data": "node scripts/parseLingshanData.js"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  },
+  "dependencies": {
+    "docx": "^9.7.1"
+  }
+}

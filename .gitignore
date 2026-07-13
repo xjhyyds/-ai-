@@ -1,0 +1,15 @@
+﻿node_modules/
+dist/
+.env
+data.db
+*.db-journal
+dev_output.txt
+dev_error.txt
+hls_output/
+frames/
+chunks/
+vectors/
+.vite/
+.vite-temp/
+.DS_Store
+*.log

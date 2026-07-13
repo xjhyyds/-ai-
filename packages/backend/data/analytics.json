@@ -1,0 +1,209 @@
+{
+  "lingshan": {
+    "totalVisits": 522,
+    "avgSatisfaction": "3.08",
+    "avgTotalCost": "895.88",
+    "avgStayDuration": "4.02",
+    "avgGroupSize": "2.62",
+    "avgTicket": "203.44",
+    "avgFood": "228.18",
+    "avgShopping": "235.81",
+    "totalRevenue": "467648",
+    "satDist": {
+      "1": 0,
+      "2": 86,
+      "3": 314,
+      "4": 114,
+      "5": 8
+    },
+    "genderDist": {
+      "女": 247,
+      "男": 275
+    },
+    "ageGroups": {
+      "18-25": 80,
+      "26-35": 178,
+      "36-45": 116,
+      "46-55": 95,
+      "56+": 53
+    },
+    "monthlyVisits": {
+      "2025-08": 68,
+      "2025-03": 35,
+      "2025-11": 31,
+      "2025-04": 49,
+      "2025-05": 54,
+      "2025-12": 60,
+      "2025-02": 13,
+      "2025-09": 73,
+      "2025-07": 42,
+      "2025-06": 49,
+      "2025-10": 38,
+      "2025-01": 10
+    }
+  },
+  "overall": {
+    "totalVisits": 140447,
+    "avgSatisfaction": "3.72",
+    "avgTotalCost": "693",
+    "avgStayDuration": "4.2",
+    "avgGroupSize": "2.6",
+    "genderDist": {
+      "女": 70118,
+      "男": 70329
+    },
+    "ageGroups": {
+      "18-25": 21749,
+      "26-35": 49307,
+      "36-45": 34484,
+      "46-55": 20009,
+      "56+": 14898
+    },
+    "satDist": {
+      "1": 0,
+      "2": 6565,
+      "3": 56819,
+      "4": 45908,
+      "5": 31155
+    },
+    "typeStats": [
+      {
+        "name": "古镇水乡",
+        "count": 31564,
+        "avgSatisfaction": "3.48",
+        "avgCost": "598",
+        "avgStay": "4.0"
+      },
+      {
+        "name": "风景名胜与休闲度假",
+        "count": 25682,
+        "avgSatisfaction": "3.58",
+        "avgCost": "651",
+        "avgStay": "4.0"
+      },
+      {
+        "name": "主题乐园",
+        "count": 17524,
+        "avgSatisfaction": "3.26",
+        "avgCost": "1576",
+        "avgStay": "9.0"
+      },
+      {
+        "name": "动植物园与水族馆",
+        "count": 16302,
+        "avgSatisfaction": "3.39",
+        "avgCost": "1068",
+        "avgStay": "4.5"
+      },
+      {
+        "name": "现代地标",
+        "count": 16257,
+        "avgSatisfaction": "3.59",
+        "avgCost": "513",
+        "avgStay": "2.8"
+      },
+      {
+        "name": "博物馆与展馆",
+        "count": 12297,
+        "avgSatisfaction": "4.76",
+        "avgCost": "164",
+        "avgStay": "2.7"
+      },
+      {
+        "name": "自然公园",
+        "count": 11717,
+        "avgSatisfaction": "4.60",
+        "avgCost": "235",
+        "avgStay": "3.2"
+      },
+      {
+        "name": "历史文化",
+        "count": 9104,
+        "avgSatisfaction": "4.20",
+        "avgCost": "391",
+        "avgStay": "2.0"
+      }
+    ],
+    "costComposition": {
+      "ticket": "14.5",
+      "food": "28.3",
+      "shopping": "30.3",
+      "transport": "10.5",
+      "entertainment": "16.4"
+    }
+  },
+  "monthly": [
+    {
+      "month": "2025-01",
+      "visits": 3450,
+      "revenue": "2621551",
+      "avgSatisfaction": "3.68"
+    },
+    {
+      "month": "2025-02",
+      "visits": 3581,
+      "revenue": "2704290",
+      "avgSatisfaction": "3.68"
+    },
+    {
+      "month": "2025-03",
+      "visits": 8261,
+      "revenue": "6024511",
+      "avgSatisfaction": "3.70"
+    },
+    {
+      "month": "2025-04",
+      "visits": 12434,
+      "revenue": "9173823",
+      "avgSatisfaction": "3.68"
+    },
+    {
+      "month": "2025-05",
+      "visits": 13936,
+      "revenue": "9932072",
+      "avgSatisfaction": "3.70"
+    },
+    {
+      "month": "2025-06",
+      "visits": 11562,
+      "revenue": "8022529",
+      "avgSatisfaction": "3.73"
+    },
+    {
+      "month": "2025-07",
+      "visits": 15493,
+      "revenue": "10825908",
+      "avgSatisfaction": "3.72"
+    },
+    {
+      "month": "2025-08",
+      "visits": 17188,
+      "revenue": "12065810",
+      "avgSatisfaction": "3.72"
+    },
+    {
+      "month": "2025-09",
+      "visits": 17616,
+      "revenue": "12195332",
+      "avgSatisfaction": "3.72"
+    },
+    {
+      "month": "2025-10",
+      "visits": 11189,
+      "revenue": "7076287",
+      "avgSatisfaction": "3.79"
+    },
+    {
+      "month": "2025-11",
+      "visits": 10853,
+      "revenue": "6801789",
+      "avgSatisfaction": "3.77"
+    },
+    {
+      "month": "2025-12",
+      "visits": 14884,
+      "revenue": "9869929",
+      "avgSatisfaction": "3.73"
+    }
+  ]
+}
